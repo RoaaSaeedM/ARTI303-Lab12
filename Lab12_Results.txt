@@ -1,0 +1,29 @@
+?- consult('Lab10_Graphs.pl').
+true.
+
+1. Dammam to Madinah
+
+?- travel('Dammam', 'Madinah', P).
+P = ['Dammam', 'Qatif', 'Madinah'] ;
+false.
+
+2. Riyadh to Makkah
+
+?- travel('Riyadh', 'Makkah', P).
+P = ['Riyadh', 'Dammam', 'Qatif', 'Madinah', 'Makkah'] ;
+false.
+
+3. Makkah to Riyadh
+
+?- travel('Makkah', 'Riyadh', P).
+P = ['Makkah', 'Madinah', 'Taif', 'Dammam', 'Riyadh'] ;
+P = ['Makkah', 'Madinah', 'Tabuk', 'Taif', 'Dammam', 'Riyadh'] ;
+P = ['Makkah', 'Riyadh'] ;
+false.
+
+4. Makkah to Madinah
+
+?- travel('Makkah', 'Madinah', P).
+P = ['Makkah', 'Madinah'] ;
+P = ['Makkah', 'Riyadh', 'Dammam', 'Qatif', 'Madinah'] ;
+false.
